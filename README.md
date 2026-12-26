@@ -1,6 +1,6 @@
 # Quiggly's Cookbook
 
-63 recipes as a single self-contained HTML page. 59 transcribed from the handwritten card box, plus 2 from the to-do sticky note, 1 added from the web, and 1 worked out in the kitchen. None of those 4 are on cards yet.
+65 recipes as a single self-contained HTML page. 59 transcribed from the handwritten card box, plus 2 from the to-do sticky note, 1 added from the web, 1 worked out in the kitchen, 1 cocktail (Spicy Tommy's Margarita), and Quiggly's Christmas Au Gratin Potatoes. None of those 6 are on cards yet.
 
 ## Files
 

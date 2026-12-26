@@ -4481,5 +4481,87 @@
         "summer"
       ]
     }
+  },
+  {
+    "title": "Quiggly's Christmas Au Gratin Potatoes",
+    "source": "Not on a card",
+    "tags": [
+      "side",
+      "potato",
+      "cheese",
+      "bake",
+      "comfort food",
+      "creamy",
+      "garlic",
+      "herbs",
+      "dinner",
+      "project",
+      "christmas",
+      "holiday",
+      "au gratin"
+    ],
+    "ingredients": [
+      "3 lb Yukon Gold potatoes, peeled & sliced 1/8 in thick",
+      "4 tbs butter, plus more for the dish",
+      "3 cloves garlic, minced",
+      "1/4 cup flour",
+      "2 cups whole milk, warmed",
+      "1 cup heavy cream",
+      "8 oz Gruyère, grated",
+      "4 oz sharp white cheddar, grated",
+      "1.5 tsp kosher salt",
+      "1/2 tsp black pepper",
+      "2 tsp fresh thyme",
+      "Pinch of nutmeg"
+    ],
+    "instructions": [
+      "Preheat oven to 375° and butter a 9x13. Slice potatoes 1/8 in thick, don't rinse them",
+      "Melt butter over medium heat. Cook garlic 30 sec, then whisk in flour for 1 min",
+      "Slowly whisk in milk & cream. Simmer ~4 min till it lightly coats a spoon",
+      "Take off heat. Stir in 2/3 of the cheese, then salt / pepper / thyme / nutmeg",
+      "Layer half the potatoes, then half the sauce. Repeat & press down to coat",
+      "Cover tight w/ foil and bake 45-55 min, till a knife slides in easily. If it doesn't, keep it covered, turn oven up to 400° and check every 15-20 min",
+      "Uncover, add the rest of the cheese and bake 25-30 min till golden",
+      "Rest 15 min"
+    ],
+    "serves": "8",
+    "prep": "50 min prep, 1 hr 25 min cook & rest",
+    "notes": "Not on a card yet. Thicker slices or two pans in the oven take longer, so go by the knife, not the clock. Make ahead: bake covered till tender, cool, and refrigerate up to 2 days. To serve, bake covered at 375° for 30-35 min, then uncover, add the rest of the cheese and bake 20-25 min (165° in the center).",
+    "keys": [
+      "yukon gold potatoes",
+      "whole milk",
+      "heavy cream",
+      "gruyere",
+      "white cheddar cheese",
+      "thyme"
+    ],
+    "staples": [
+      "butter",
+      "garlic",
+      "flour",
+      "kosher salt",
+      "black pepper",
+      "nutmeg"
+    ],
+    "facets": {
+      "Dish": [
+        "side"
+      ],
+      "Method": [
+        "bake"
+      ],
+      "Effort": [
+        "dinner",
+        "project"
+      ],
+      "Vibe": [
+        "potato",
+        "cheese",
+        "comfort food",
+        "creamy",
+        "garlic",
+        "herbs"
+      ]
+    }
   }
 ]
